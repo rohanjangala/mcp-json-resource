@@ -1,0 +1,28 @@
+{
+  "name": "mercor_application",
+  "version": "1.0.0",
+  "description": "This is for the project mercor_application intends to filter top five applicants.",
+  "main": "src/index.ts",
+  "scripts": {
+    "server:build": "tsc",
+    "server:build:watch": "tsc --watch",
+    "server:dev": "tsx src/index.ts",
+    "parser:dev": "tsx src/parser.ts",
+    "server:inspect": "npx @modelcontextprotocol/inspector npm run server:dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.0",
+    "csv-parse": "^6.1.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/inspector": "^0.16.2",
+    "@types/node": "^24.1.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,117 @@
+I am building an MCP server that handles the details of the applicants.
+
+It can automatically fetches this information to any clients for handling.
+
+If you specify the output format, the model uses all its resources towards that output.
+
+
+Give me the top five applicants among the list. Keep your evaluation thorough by going through each and every person's related experience.
+
+The team has to be diverse of 5 people to hire, and communicate why they were chosen with one brief line for each. Do give any other info. Answer in the format 1. [Name] ([Country], [Salary Expectation]): [reason]
+
+Clever Raccoon (Spain, $126,180)
+Zealous Fox (Viet Nam, $100,559)
+Energetic Iguana (Colombia, $66,708)
+Clever Monkey (Brazil, $117,548)
+Intelligent Wombat (USA, $55,905)
+
+Clever Monkey (Brazil, $117,548): Extensive full-stack and project management experience across multiple industries, strong in backend and cloud technologies.
+Noble Flamingo (USA, $112,253): Senior legal and management roles, brings business, compliance, and leadership expertise to the team.
+Unique Platypus (Brazil, $143,487): Backend engineer and project manager with deep experience in AWS, Python, and Agile, ideal for scalable product development.
+Clever Raccoon (Spain, $126,180): Combines full-stack development with UI/UX design and architecture, bridging technical and creative needs.
+Energetic Iguana (Colombia, $66,708): Versatile consultant with broad cloud, database, and IoT skills, offering cost-effective senior technical expertise.
+
+Zealous Fox (Viet Nam, $100,559): Extensive cloud solutions architecture and full-stack development experience, demonstrating leadership and versatility.
+Courageous Snake (Seattle, USA, $138,337): Strong cloud engineering and data analysis skills, with UI/UX design experience, making them a well-rounded asset.
+Kind Lemur (Pakistan, $140,399): Mobile app development specialist with expertise in both Java and Kotlin, crucial for mobile-focused projects.
+Intelligent Wombat (Troy, USA, $55,905): Exceptionally broad full-stack experience with NLP skills, adding unique technical depth to the team.
+Zealous Manatee (Brazil, $119,602): Research and development background brings a fresh perspective and innovation focus to the team.
+
+Clever Monkey (Brazil, $117,548): Extensive full-stack and project management experience spanning multiple industries.
+Intelligent Wombat (USA, $55,905): Exceptionally broad full-stack expertise with unique NLP skills, adding critical technical depth.
+Clever Raccoon (Spain, $126,180): Bridges full-stack development with UI/UX design, offering a balanced, creative-tech approach.
+Zealous Fox (Viet Nam, $100,559): Proven cloud architect with full-stack capabilities, demonstrating strong leadership in scalable solutions.
+Energetic Iguana (Colombia, $66,708): Versatile consultant with broad cloud, database, and IoT skills, providing cost-effective senior expertise.
+
+
+Original Format:
+
+{
+    "name": "",
+    "email": "",
+    "phone": "",
+    "location": "",
+    "submitted_at": "",
+    "work_availability": [
+      "",
+      ""
+    ],
+    "annual_salary_expectation": {
+      "full-time": ""
+    },
+    "work_experiences": [
+      {
+        "company": "",
+        "roleName": ""
+      },
+      {
+        "company": "",
+        "roleName": ""
+      },
+      {
+        "company": "",
+        "roleName": ""
+      }, ...
+    ],
+    "education": {
+      "highest_level": "",
+      "degrees": [
+        {
+          "degree": "",
+          "subject": "",
+          "school": "",
+          "gpa": "",
+          "startDate": "",
+          "endDate": "",
+          "originalSchool": "",
+          "isTop50": true/false
+        },
+        {
+          "degree": "",
+          "subject": "",
+          "school": "",
+          "gpa": "",
+          "startDate": "",
+          "endDate": "",
+          "originalSchool": "",
+          "isTop50": true/false
+        }, ...
+      ]
+    },
+    "skills": [
+      "",
+      "",
+      "", ...
+    ]
+  }
+
+Changed Format:
+
+{
+  Name: "",
+  Email: "",
+  Phone: "",
+  Location: "",
+  Work_Availability: "full-time,part-time",
+  Full_Time_Expectation: "",
+  Work_Experiences: " [company] - [roleName] | [company] - [roleName] | ... "
+  Highest_Education_Level: "",
+  Skills: ""
+}
+
+-------------------
+
+REFERENCES
+
+https://www.youtube.com/watch?v=ZoZxQwp1PiM&list=PL_k4kOwjaZOMDzroxqm2nwD2NTc8Halip&index=6
+https://github.com/rohanjangala/generative-ai-with-javascript/blob/main/lessons/07-mcp/README.md

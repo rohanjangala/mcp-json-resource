@@ -1,0 +1,17 @@
+{
+	"servers": {
+		"test-applicants": {
+			"type": "stdio",
+			"command": "node",
+			"args": ["build/index.js"],
+			"cwd": "${workspaceFolder}",
+			"dev": {
+				"watch": "build/**/*.js",
+				"debug": {
+					"type": "node"
+				}
+			}
+		}
+	},
+	"inputs": []
+}
